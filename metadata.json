@@ -1,0 +1,6 @@
+{
+  "name": "VoyageStay",
+  "description": "Search, compare, and book verified hotels and resorts with transparent pricing, instant room selection, and trip management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

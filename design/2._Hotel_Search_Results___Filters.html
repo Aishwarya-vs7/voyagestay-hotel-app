@@ -1,0 +1,647 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotels in Goa — VoyageStay</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea14a24f811787be===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'travel-blue': '#008CFF',
+        'coral-deal': '#FF5A36',
+        'deep-navy': '#0F172A',
+        'cool-bg': '#F5F7FA',
+        'card-white': '#FFFFFF',
+        'success': '#0D7A3F',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F6EC',
+        'on-success-container': '#09542B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#005CAB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EBF4FF',
+        'light-on-primary-container': '#00315F',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#0F172A',
+        'light-tertiary': '#B22301',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE9',
+        'light-on-tertiary-container': '#8C1900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F5F7FA',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#73ADFF',
+        'dark-primary': '#73ADFF',
+        'dark-on-primary': '#00315F',
+        'dark-primary-container': '#004786',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#FFB4A3',
+        'dark-on-tertiary': '#630F00',
+        'dark-tertiary-container': '#8C1900',
+        'dark-on-tertiary-container': '#FFDAD2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263348',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#005CAB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar (Shared Shell) -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../home-hotel-search/HomeHotelSearch.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">travel_explore</span>
+          </span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tracking-tight">VoyageStay</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-sm sm:gap-gutter-md">
+          <button type="button" class="hidden sm:inline-flex items-center gap-gutter-xs px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">language</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">USD · EN</span>
+          </button>
+          <a href="#list-property" class="hidden md:inline-flex items-center gap-gutter-xs px-3 py-2 rounded text-light-on-surface hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">apartment</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">List Your Property</span>
+          </a>
+          <a href="../booking-confirmation-trips/BookingConfirmationTrips.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">luggage</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">My Trips</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Sticky Search Summary & Sort Bar -->
+    <div class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 lg:px-gutter-lg py-3 flex flex-col gap-3">
+        <!-- Search Summary Row -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm sm:gap-gutter-md">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Goa, India</span>
+            </div>
+            <span class="text-light-outline-variant">|</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">Fri, 14 Aug – Mon, 17 Aug (3 Nights)</span>
+            <span class="text-light-outline-variant hidden sm:inline">|</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">2 Adults · 1 Room</span>
+          </div>
+          <a href="../home-hotel-search/HomeHotelSearch.html" class="inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded border border-light-primary text-light-primary hover:bg-light-primary-container font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">edit</span>
+            <span>Edit Search</span>
+          </a>
+        </div>
+
+        <!-- Sort Tabs & Map View Toggle -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant">
+          <div role="tablist" aria-label="Sort results" class="flex flex-wrap items-center gap-gutter-xs sm:gap-gutter-md">
+            <span class="font-label text-label-md text-light-on-surface-variant mr-1">Sort by:</span>
+            <button type="button" role="tab" aria-selected="true" data-sort="popular" class="sort-tab px-3 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md cursor-pointer">Popularity</button>
+            <button type="button" role="tab" aria-selected="false" data-sort="price-asc" class="sort-tab px-3 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md cursor-pointer">Price: Low to High</button>
+            <button type="button" role="tab" aria-selected="false" data-sort="price-desc" class="sort-tab px-3 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md cursor-pointer">Price: High to Low</button>
+            <button type="button" role="tab" aria-selected="false" data-sort="rating" class="sort-tab px-3 py-1.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md cursor-pointer">User Rating</button>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button id="mobileFilterBtn" type="button" class="lg:hidden inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-on-surface cursor-pointer">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">tune</span>
+              <span>Filters</span>
+            </button>
+            <button id="mapToggleBtn" type="button" aria-pressed="false" class="inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-travel-blue font-label text-label-md text-light-on-surface cursor-pointer">
+              <span class="material-symbols-outlined text-light-primary text-body-lg" aria-hidden="true">map</span>
+              <span>Map View</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Two-Column Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 lg:px-gutter-lg py-gutter-lg">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left Filter Sidebar -->
+        <aside id="filterSidebar" class="hidden lg:block lg:col-span-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md shadow-sm">
+          <div class="flex items-center justify-between pb-3 border-b border-light-outline-variant mb-gutter-md">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Filters</h2>
+            <button id="resetFiltersBtn" type="button" class="font-label text-label-md text-light-primary hover:underline cursor-pointer">Reset All</button>
+          </div>
+
+          <div class="flex flex-col gap-gutter-lg">
+            <!-- Price Range Slider -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface">Price per night</span>
+                <span id="priceCapLabel" class="font-label text-label-md text-light-primary tabular-nums">Up to $350</span>
+              </div>
+              <input id="priceSlider" type="range" min="80" max="350" step="10" value="350" class="w-full accent-light-primary cursor-pointer">
+              <div class="flex justify-between font-body text-body-sm text-light-on-surface-variant tabular-nums">
+                <span>$80</span>
+                <span>$350+</span>
+              </div>
+            </div>
+
+            <!-- Star Category -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-label text-label-lg text-light-on-surface">Star Category</span>
+              <label class="flex items-center justify-between cursor-pointer">
+                <span class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <input type="checkbox" class="star-filter rounded border-light-outline-variant text-light-primary focus:ring-travel-blue" value="5" checked>
+                  <span>5-Star Luxury</span>
+                </span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">42</span>
+              </label>
+              <label class="flex items-center justify-between cursor-pointer">
+                <span class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <input type="checkbox" class="star-filter rounded border-light-outline-variant text-light-primary focus:ring-travel-blue" value="4" checked>
+                  <span>4-Star Upscale</span>
+                </span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">118</span>
+              </label>
+              <label class="flex items-center justify-between cursor-pointer">
+                <span class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <input type="checkbox" class="star-filter rounded border-light-outline-variant text-light-primary focus:ring-travel-blue" value="3" checked>
+                  <span>3-Star Comfort</span>
+                </span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">84</span>
+              </label>
+            </div>
+
+            <!-- User Rating -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-label text-label-lg text-light-on-surface">User Rating</span>
+              <label class="flex items-center gap-gutter-sm cursor-pointer font-body text-body-md text-light-on-surface">
+                <input type="radio" name="ratingFilter" value="4.5" class="text-light-primary focus:ring-travel-blue">
+                <span class="tabular-nums">4.5+ Excellent</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm cursor-pointer font-body text-body-md text-light-on-surface">
+                <input type="radio" name="ratingFilter" value="4.0" class="text-light-primary focus:ring-travel-blue" checked>
+                <span class="tabular-nums">4.0+ Very Good</span>
+              </label>
+            </div>
+
+            <!-- Property Type -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-label text-label-lg text-light-on-surface">Property Type</span>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Hotel</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Resort</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Villa</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Homestay</span>
+              </label>
+            </div>
+
+            <!-- Popular Amenities -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-label text-label-lg text-light-on-surface">Popular Amenities</span>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Free Wi-Fi</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Swimming Pool</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Free Breakfast</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Spa</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-travel-blue">
+                <span>Free Cancellation</span>
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Hotel Results List -->
+        <section class="lg:col-span-9 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">Showing 4 properties in Goa</h1>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Prices shown per night before taxes</span>
+          </div>
+
+          <!-- Optional Map Banner (Hidden until toggled) -->
+          <div id="mapPreviewBanner" hidden class="bg-light-primary-container border border-travel-blue rounded-md p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-headline-sm" aria-hidden="true">pin_drop</span>
+              <div>
+                <p class="font-label text-label-lg text-light-on-primary-container">Interactive Map View Active</p>
+                <p class="font-body text-body-sm text-light-on-primary-container">Highlighting 4 beachfront &amp; boutique properties across Candolim, Assagao, and Baga.</p>
+              </div>
+            </div>
+            <button id="closeMapBtn" type="button" class="font-label text-label-md text-light-primary hover:underline cursor-pointer">Hide Map</button>
+          </div>
+
+          <div id="hotelList" class="flex flex-col gap-gutter-md">
+
+            <!-- Hotel Card 1 -->
+            <article data-price="240" data-stars="5" data-rating="4.8" class="hotel-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm hover:border-travel-blue transition-colors duration-state-change overflow-hidden grid grid-cols-1 md:grid-cols-12">
+              <div class="md:col-span-4 relative h-52 md:h-auto bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDS8PAAgWsdtb1JCN76HeJJcS7h-75gmkr8YeUY9kVNdZetuU8-ePpLl6JNOEOc7wC19-MBCs_BClsBSjbVFZLENyp1gUhET6OpYljfFAcIJPoQufaHVFhXkEprK5tgUI4e6ImuGPuiE6OWCgbhwUVbSUp5QQ6sxnsUYz_G4B2NA1j1tliKhbdQDqxebzzFJhdRDSuwd5NVxJz75FxaPhnIdAGiWR10qP88VNg1iUVrUfdYWck-mAZT" alt="The Azure Bay Resort &amp; Spa" class="w-full h-full object-cover" data-stitch-original-src="4b5a3c4a925cda85===../../images/hotel_azure_bay.jpg">
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-light-tertiary text-light-on-tertiary font-label text-label-sm">SAVE 20% TODAY</span>
+              </div>
+              <div class="md:col-span-5 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <span class="inline-flex items-center gap-0.5 text-warning font-label text-label-sm tabular-nums">
+                      <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                      <span>5-Star Resort</span>
+                    </span>
+                    <span class="inline-flex items-center gap-gutter-xs px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums">4.8/5 Excellent</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">(1,420 reviews)</span>
+                  </div>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">The Azure Bay Resort &amp; Spa</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">near_me</span>
+                    <span>Candolim · 0.4 km from Candolim Beach</span>
+                  </p>
+                </div>
+
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Free Wi-Fi</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Infinity Pool</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Free Breakfast</span>
+                </div>
+
+                <div class="flex items-center gap-gutter-xs text-on-success-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                  <span>Free Cancellation till 13 Aug</span>
+                </div>
+              </div>
+
+              <div class="md:col-span-3 p-gutter-md bg-light-surface-container-low border-t md:border-t-0 md:border-l border-light-outline-variant flex flex-row md:flex-col justify-between items-center md:items-end gap-gutter-sm">
+                <div class="text-left md:text-right">
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$300</span>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums">$240</div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">+ $38 taxes &amp; fees</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">per night</p>
+                </div>
+                <a href="../hotel-details-rooms/HotelDetailsRooms.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-travel-blue font-label text-label-lg transition-colors duration-state-change text-center">
+                  View Rooms
+                </a>
+              </div>
+            </article>
+
+            <!-- Hotel Card 2 -->
+            <article data-price="156" data-stars="4" data-rating="4.6" class="hotel-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm hover:border-travel-blue transition-colors duration-state-change overflow-hidden grid grid-cols-1 md:grid-cols-12">
+              <div class="md:col-span-4 relative h-52 md:h-auto bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0gdbdGxUk7kXFHlAA7hhYSQq8ggFmMxvQtaOWTTfbxXSAyNrMmlZze2PZ3rAHL3htYLpmBvzJZtUsfI631JFVV90bjT2LzB5PDky8mRHgckMvghttbZCQSXlUa6tWK50DyZWqFCXvj3ObzFc4FbSGjUD2YqwsIABlK_fPohKh2xGOQLg6SYAqYLszpPN7QGlERO67vUaY5YQEyA7y1zbbhMV_Np0vjEjdjxZUf-voEOQKwNrbwcGKZBGf" alt="Villa Solis Boutique Retreat" class="w-full h-full object-cover" data-stitch-original-src="61bbdbe798fd1c8d===../../images/hotel_villa_solis.jpg">
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-success-container text-on-success-container font-label text-label-sm">BREAKFAST INCLUDED</span>
+              </div>
+              <div class="md:col-span-5 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <span class="inline-flex items-center gap-0.5 text-warning font-label text-label-sm tabular-nums">
+                      <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                      <span>4-Star Villa</span>
+                    </span>
+                    <span class="inline-flex items-center gap-gutter-xs px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums">4.6/5 Excellent</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">(640 reviews)</span>
+                  </div>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Villa Solis Boutique Retreat</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">near_me</span>
+                    <span>Assagao · 1.8 km from Vagator Beach</span>
+                  </p>
+                </div>
+
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Plunge Pool</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Free Wi-Fi</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Garden Spa</span>
+                </div>
+
+                <div class="flex items-center gap-gutter-xs text-on-success-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                  <span>Free Cancellation · Pay at Property</span>
+                </div>
+              </div>
+
+              <div class="md:col-span-3 p-gutter-md bg-light-surface-container-low border-t md:border-t-0 md:border-l border-light-outline-variant flex flex-row md:flex-col justify-between items-center md:items-end gap-gutter-sm">
+                <div class="text-left md:text-right">
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$195</span>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums">$156</div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">+ $24 taxes &amp; fees</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">per night</p>
+                </div>
+                <a href="../hotel-details-rooms/HotelDetailsRooms.html" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-travel-blue font-label text-label-lg transition-colors duration-state-change text-center">
+                  View Rooms
+                </a>
+              </div>
+            </article>
+
+            <!-- Hotel Card 3 -->
+            <article data-price="184" data-stars="5" data-rating="4.7" class="hotel-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm hover:border-travel-blue transition-colors duration-state-change overflow-hidden grid grid-cols-1 md:grid-cols-12">
+              <div class="md:col-span-4 relative h-52 md:h-auto bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIWTP6OT5ZyAJT8yOlS_K1uP0zBd_fo7NW2XAzUyGCKNXB5rvLXefHwmgrh-lsYQ8gvLEeJ_1dGPvySWP0YZ4ldNuxzrPWj_dUB1WMB12UuhX5MNnaNZ0eiYaj-7WDsWvYEO1ujh3Zf53LlDvQxQF_0uTT7h6hWQbmh2sCjhCthCf0290L4AzI8ZeRjjgKsafee1e3VlzBPHPuDB4yiBSjgqz4DFIu2_lPtf4kPGNkUMg-pUfw5bRKBbQas53N" alt="Palm Crest Oceanfront Suites" class="w-full h-full object-cover" data-stitch-original-src="df3c642d66b85a1c===../../images/hotel_skyline_suites.jpg">
+              </div>
+              <div class="md:col-span-5 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <span class="inline-flex items-center gap-0.5 text-warning font-label text-label-sm tabular-nums">
+                      <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                      <span>5-Star Hotel</span>
+                    </span>
+                    <span class="inline-flex items-center gap-gutter-xs px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums">4.7/5 Excellent</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">(980 reviews)</span>
+                  </div>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Palm Crest Oceanfront Suites</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">near_me</span>
+                    <span>Baga · 0.2 km from Baga Beach</span>
+                  </p>
+                </div>
+
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Ocean View</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Swimming Pool</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Airport Shuttle</span>
+                </div>
+
+                <div class="flex items-center gap-gutter-xs text-on-success-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                  <span>Free Cancellation till 13 Aug</span>
+                </div>
+              </div>
+
+              <div class="md:col-span-3 p-gutter-md bg-light-surface-container-low border-t md:border-t-0 md:border-l border-light-outline-variant flex flex-row md:flex-col justify-between items-center md:items-end gap-gutter-sm">
+                <div class="text-left md:text-right">
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$230</span>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums">$184</div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">+ $29 taxes &amp; fees</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">per night</p>
+                </div>
+                <a href="../hotel-details-rooms/HotelDetailsRooms.html" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-travel-blue font-label text-label-lg transition-colors duration-state-change text-center">
+                  View Rooms
+                </a>
+              </div>
+            </article>
+
+            <!-- Hotel Card 4 -->
+            <article data-price="112" data-stars="3" data-rating="4.3" class="hotel-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm hover:border-travel-blue transition-colors duration-state-change overflow-hidden grid grid-cols-1 md:grid-cols-12">
+              <div class="md:col-span-4 relative h-52 md:h-auto bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7oxpmBj9BKpM4GykpMWxz7I53GWjKU1OjcwuBWk8XM4phmlLTQPW2Xn5qqC7qqV8dPau-tyZsAdqswzYLuqV5mDx7UyXo_vdcaM7n0rsylcntpzkzEv2NZDd-e6FdijUXBfb4xCiF17cFQcjpqV5rx0RacR1idrOD3Ksa2zQBpMUEGB7hMqQU9v3cFa06xqeQEMHaaxlCJYlrY2qZGWwb5h-L9JL26kkHLxQUrUamtelWngRJKIyM19L1Nl8" alt="Casa Miramar Coastal Inn" class="w-full h-full object-cover" data-stitch-original-src="4af68f18c1d72841===../../images/hotel_dining_terrace.jpg">
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-light-tertiary text-light-on-tertiary font-label text-label-sm">2 ROOMS LEFT</span>
+              </div>
+              <div class="md:col-span-5 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <span class="inline-flex items-center gap-0.5 text-warning font-label text-label-sm tabular-nums">
+                      <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                      <span>3-Star Hotel</span>
+                    </span>
+                    <span class="inline-flex items-center gap-gutter-xs px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums">4.3/5 Very Good</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">(512 reviews)</span>
+                  </div>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Casa Miramar Coastal Inn</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-1">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">near_me</span>
+                    <span>Miramar · 0.6 km from Miramar Beach</span>
+                  </p>
+                </div>
+
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Free Wi-Fi</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Rooftop Cafe</span>
+                  <span class="px-2.5 py-1 rounded-full bg-light-surface-container font-label text-label-sm text-light-on-surface">Parking</span>
+                </div>
+
+                <div class="flex items-center gap-gutter-xs text-on-success-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                  <span>Free Cancellation till 12 Aug</span>
+                </div>
+              </div>
+
+              <div class="md:col-span-3 p-gutter-md bg-light-surface-container-low border-t md:border-t-0 md:border-l border-light-outline-variant flex flex-row md:flex-col justify-between items-center md:items-end gap-gutter-sm">
+                <div class="text-left md:text-right">
+                  <span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">$140</span>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums">$112</div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">+ $18 taxes &amp; fees</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">per night</p>
+                </div>
+                <a href="../hotel-details-rooms/HotelDetailsRooms.html" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-travel-blue font-label text-label-lg transition-colors duration-state-change text-center">
+                  View Rooms
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var priceSlider = document.getElementById('priceSlider');
+      var priceCapLabel = document.getElementById('priceCapLabel');
+      var cards = Array.from(document.querySelectorAll('.hotel-card'));
+      var hotelList = document.getElementById('hotelList');
+      var mapToggleBtn = document.getElementById('mapToggleBtn');
+      var mapPreviewBanner = document.getElementById('mapPreviewBanner');
+      var closeMapBtn = document.getElementById('closeMapBtn');
+      var mobileFilterBtn = document.getElementById('mobileFilterBtn');
+      var filterSidebar = document.getElementById('filterSidebar');
+
+      function applyFilters() {
+        var maxPrice = parseInt(priceSlider.value, 10);
+        priceCapLabel.textContent = maxPrice >= 350 ? 'Up to $350+' : 'Up to $' + maxPrice;
+        var checkedStars = Array.from(document.querySelectorAll('.star-filter:checked')).map(function (c) { return c.value; });
+        var minRating = parseFloat(document.querySelector('input[name="ratingFilter"]:checked').value);
+        cards.forEach(function (card) {
+          var p = parseInt(card.getAttribute('data-price'), 10);
+          var s = card.getAttribute('data-stars');
+          var r = parseFloat(card.getAttribute('data-rating'));
+          var visible = p <= maxPrice && (checkedStars.length === 0 || checkedStars.includes(s)) && r >= minRating;
+          card.hidden = !visible;
+        });
+      }
+
+      priceSlider.addEventListener('input', applyFilters);
+      document.querySelectorAll('.star-filter, input[name="ratingFilter"]').forEach(function (el) {
+        el.addEventListener('change', applyFilters);
+      });
+
+      document.getElementById('resetFiltersBtn').addEventListener('click', function () {
+        priceSlider.value = 350;
+        document.querySelectorAll('.star-filter').forEach(function (c) { c.checked = true; });
+        document.querySelector('input[name="ratingFilter"][value="4.0"]').checked = true;
+        applyFilters();
+      });
+
+      document.querySelectorAll('.sort-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('.sort-tab').forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-light-primary-container', 'text-light-on-primary-container');
+            t.classList.add('text-light-on-surface-variant');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
+          tab.classList.remove('text-light-on-surface-variant');
+
+          var mode = tab.getAttribute('data-sort');
+          var sorted = cards.slice().sort(function (a, b) {
+            if (mode === 'price-asc') return parseInt(a.dataset.price, 10) - parseInt(b.dataset.price, 10);
+            if (mode === 'price-desc') return parseInt(b.dataset.price, 10) - parseInt(a.dataset.price, 10);
+            if (mode === 'rating') return parseFloat(b.dataset.rating) - parseFloat(a.dataset.rating);
+            return 0;
+          });
+          sorted.forEach(function (c) { hotelList.appendChild(c); });
+        });
+      });
+
+      mapToggleBtn.addEventListener('click', function () {
+        var next = mapPreviewBanner.hidden;
+        mapPreviewBanner.hidden = !next;
+        mapToggleBtn.setAttribute('aria-pressed', String(next));
+      });
+      closeMapBtn.addEventListener('click', function () {
+        mapPreviewBanner.hidden = true;
+        mapToggleBtn.setAttribute('aria-pressed', 'false');
+      });
+
+      mobileFilterBtn.addEventListener('click', function () {
+        filterSidebar.classList.toggle('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>
